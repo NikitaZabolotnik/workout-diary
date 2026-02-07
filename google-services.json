@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903689037822",
+    "project_id": "workout-diary-92263",
+    "storage_bucket": "workout-diary-92263.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903689037822:android:e2f1d5747136d3ec7d02af",
+        "android_client_info": {
+          "package_name": "com.anonymous.workoutdiary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK8m9IzlKWeoH7K5kP3HTsQC_IT8X0OY4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

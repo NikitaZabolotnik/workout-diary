@@ -1,30 +1,33 @@
 {
   "expo": {
-    "name": "workout-diary",
-    "slug": "workout-diary",
+    "name": "FitTrack",
+    "slug": "FitTrack",
     "version": "1.0.0",
+    "updates": { "enabled": false },
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/app-icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/app-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
-    },
+    "ios": { "supportsTablet": true },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/app-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.workoutdiary",
+      "googleServicesFile": "./google-services.json"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "web": { "favicon": "./assets/app-icon.png" },
+    "extra": {
+      "eas": { "projectId": "e5c474fc-79c1-497d-93ec-87f67926c08f" }
+    },
+    "plugins": ["@react-native-firebase/app", "expo-build-properties"]
   }
 }
